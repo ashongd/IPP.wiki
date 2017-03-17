@@ -34,82 +34,66 @@ A new topic introduced each week with lecture. Accompanied with practical coding
 
 **Module Aims**
 
-•Write GUI and/or database integration code.
+* Write GUI and/or database integration code.
 
+* Write and understand algorithms.
 
-•Write and understand algorithms.
+* Searching algorithms.
 
+* Sorting algorithms.
 
-•Searching algorithms.
+* Algorithmic complexity.
 
+* Write some C++ code.
 
-•Sorting algorithms.
+* BIT & MC will not be tested on C++ syntax.
 
+* Understand memory.
 
-•Algorithmic complexity.
+* Pointers.
 
+* Stack and Heap.
 
-•Write some C++ code.
+* Understand data structures.
 
+* Stack.
 
-•BIT & MC will not be tested on C++ syntax.
+* Queue.
 
+* Array.
 
-•Understand memory.
+* Vector.
 
+* Understand testing.
 
-•Pointers.
-
-
-•Stack and Heap.
-
-
-•Understand data structures.
-
-
-•Stack.
-
-
-•Queue.
-
-
-•Array.
-
-
-•Vector.
-
-
-•Understand testing.
-
-
-•Automated testing.
+* Automated testing.
 
 
 
 **Languages**
 
-Assuming you have working knowledge of Python..
+* Assuming you have working knowledge of Python..
 
-C++ introduced during the module
+* C++ introduced during the module
 
-Majority of students expected to work in C++.
+* Majority of students expected to work in C++.
 
-Tested on C++ syntax during phase tests.
+* Tested on C++ syntax during phase tests.
 
-BIT/ITB and Multimedia Computing students
+* BIT/ITB and Multimedia Computing students
 
-Expected to complete some C++ labs
+* Expected to complete some C++ labs
 
-Will not be asked questions regarding C++ syntax during phase tests.
+* Will not be asked questions regarding C++ syntax during phase tests.
 
-Can be asked generalised questions re. differences C++ &. Python.
+* Can be asked generalised questions re. differences C++ &. Python.
 
  
 **Sauce Of Reading**
 
 There is no required reading for this module. However, the following resources can be recommended.
 
-•Python
+* Python
 
 
 Learning Python, .th Edition. Mark Lutz, OReilly.
@@ -121,7 +105,7 @@ online.
 The .COM material and reading list.
 
 
-**•C++**
+* C++
 
 C++ Programming In Easy Steps, .th Edition. Mike McGrath.
 
