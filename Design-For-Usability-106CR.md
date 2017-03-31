@@ -108,3 +108,8 @@ Desurvire File
 Federof File
 nokia File
 pinele File
+
+
+**PROJECT**
+106CR: A report that contains a GUI design for your project and explanation for the rationale behind it, and how you would evaluate your GUI design (implementation not required) (a maximum of 500 words in Coventry University Harvard referencing style)
+
