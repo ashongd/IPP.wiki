@@ -42,6 +42,17 @@ On successful completion of this module you should be able to:
 You will be asked to complete a module questionnaire giving your views on how the module has gone. Please answer as honestly, thoughtfully and fully as you can.  The results will be used to guide the future development of the module and help fellow students. 
 
 
+**PROJECTS**
+•	104KM: 
+A report that evaluates the Agile scrum method for your project and compare it with alternatives (a maximum of 500 words in Coventry University Harvard referencing style.
+
+
+References:
+•	Internet article (2016) Agile & Waterfall Methodologies – A Side-By-Side Comparison. [Online] Available at  http://www.base36.com/2012/12/agile-waterfall-methodologies-a-side-by-side-comparison/ [Accessed 30th March, 2017].
+•	Mahdi Javanmard, Maryam Alian (2015). Comparison between Agile and Traditional software development methodologies (PDF Download Available). [Online] Available at https://www.researchgate.net/publication/278300889_Comparison_between_Agile_and_Traditional_software_development_methodologies  [Accessed 16th March, 2017].
+
+
+
 
 
 
